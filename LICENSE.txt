@@ -20,9 +20,11 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
-WDI data: The World Bank, World Development Indicators (CC BY 4.0), results rounded, birth shares estimated.
+WDI data: World Bank, World Development Indicators (CC BY 4.0), 2024 and earlier observations. Values rounded, birth shares estimated. Data are illustrative and do not determine life stories.
+Other data providers include UN Population Division, UN Statistics Division, Eurostat, national statistical offices, OECD, UNESCO UIS, ITU, IEA, WHO and partner agencies. Input data may be subject to third-party terms.
+https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets
 https://databank.worldbank.org/source/world-development-indicators
-Location data: GeoNames (CC BY 4.0) https://www.geonames.org/
+Location data: GeoNames (CC BY 4.0), selected settlement coordinates, Chinese labels adapted for the game. https://www.geonames.org/
 https://creativecommons.org/licenses/by/4.0/
 Coastlines: Natural Earth (public domain) https://www.naturalearthdata.com/
 
