@@ -1,3 +1,54 @@
+Another Window – World births (L6)
+
+World births, sex ratios at birth, age of mothers, population indicators and
+sex-specific period life tables: © 2024 United Nations, Department of Economic
+and Social Affairs, Population Division. World Population Prospects 2024.
+https://population.un.org/wpp/
+Creative Commons Attribution 3.0 IGO https://creativecommons.org/licenses/by/3.0/igo/
+Adaptation: filtered to the 2023 estimates for countries/areas, converted the
+birth and population units to persons, compacted the female/male qx tables,
+and derived shares from the sum of the selected rows. The last age is 100+.
+
+Household observations: United Nations, Department of Economic and Social
+Affairs, Population Division (2026). Database on Household Size and Composition
+2026. UN DESA/POP/2026/DC/NO.15. https://population.un.org/Household/
+Creative Commons Attribution 3.0 IGO https://creativecommons.org/licenses/by/3.0/igo/
+Adaptation: selected household percentages and mean household size from
+available household surveys/censuses since 2005. Shares among households with
+children and intergenerational households inform fictional living arrangements.
+
+China: National Bureau of Statistics, UNICEF China and UNFPA China (2023).
+What the 2020 Census Can Tell Us About Children in China: Facts and Figures,
+Table 19. https://www.stats.gov.cn/zs/tjwh/tjkw/tjzl/202304/P020230419425666818737.pdf
+Used ten published percentages for urban and rural child living arrangements.
+Fictional care roles condition on the presence of an adult, not marital status.
+
+Contextual indicators: World Bank, World Development Indicators.
+https://databank.worldbank.org/source/world-development-indicators
+https://datacatalog.worldbank.org/public-licenses
+https://creativecommons.org/licenses/by/4.0/
+Adaptation: selected and rounded observations from 2015–2024, prioritizing 2023.
+Underlying producers include national statistical institutions, ILO (modelled
+employment estimates), UNESCO Institute for Statistics, ITU, UN Population
+Division, World Bank electricity access data and the WHO/UNICEF Joint Monitoring
+Programme for Water Supply, Sanitation and Hygiene. Third-party terms may apply.
+Indicators include population urbanization, sector of employment, internet use,
+wage and salaried employment, GDP per capita (current USD), income shares, drinking water services, electricity
+access, primary school starting age and lower secondary completion.
+
+Location references: GeoNames, https://www.geonames.org/ (cities500, selected
+settlement coordinates rounded for an approximate country/area marker).
+Creative Commons Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+Map outlines: Natural Earth, https://www.naturalearthdata.com/ (public domain).
+
+Names, illustrations, households, financial balances, locations within each
+country/area, choices, causal links and endings are fictional interpretations.
+No individual's census record or personal health data is used. The original
+sources and their licensing agencies do not endorse this game or its results.
+Names and schematic boundaries imply no position on legal status or sovereignty.
+
+Credits for earlier editions and the common game engine follow.
+
 The MIT License
 
 Copyright © 2010-2023 three.js authors
